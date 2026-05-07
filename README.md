@@ -19,7 +19,7 @@ Ogni repository include documentazione, istruzioni di avvio e le scelte tecniche
 
 ## 📫 Contatti
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arianna-trotta-83023a184/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arianna-trotta)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:arianna.trotta@hotmail.it)
 
 ***
